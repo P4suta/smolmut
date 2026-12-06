@@ -12,7 +12,7 @@ runs:
   steps:
     - uses: jdx/mise-action@c2a87611a18de5b3828c5652fe268e992400cb5c
       with:
-        version: 2026.10.22
+        version: 2026.12.2
         install: true
         cache: true
     # The cache holds the user-wide Gleam package store that manifests pin.
